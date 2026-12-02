@@ -31,6 +31,8 @@ I wanted to learn electronics, and be consistent toward this project. I am reall
 - Tactile Buttons
 
 **CAD Pictures (ONSHAPE)**
+
+
 **FRONT**
 <img width="372" height="386" alt="image" src="https://github.com/user-attachments/assets/5965bba5-f5c0-4b3b-9a2b-8c9ad73442b7" />
 
