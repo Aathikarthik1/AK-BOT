@@ -37,5 +37,21 @@ I wanted to learn electronics, and be consistent toward this project. I am reall
 <img width="372" height="386" alt="image" src="https://github.com/user-attachments/assets/5965bba5-f5c0-4b3b-9a2b-8c9ad73442b7" />
 
 **SIDE**
+<img width="398" height="384" alt="image" src="https://github.com/user-attachments/assets/bb1988f6-c5e9-48c4-aa57-29a6615eb2bc" />
+
+**Back**
+
+<img width="367" height="386" alt="image" src="https://github.com/user-attachments/assets/886e2376-0cc0-4e8a-8c02-0121e9ad6d88" />
+
+**Bottom**
+
+<img width="265" height="192" alt="image" src="https://github.com/user-attachments/assets/134c3505-edf8-40c7-893a-9f2c645ad99f" />
+
+**Top**
+
+<img width="335" height="291" alt="image" src="https://github.com/user-attachments/assets/d75ff8d3-6c43-42f7-967d-3dd044bdf1b6" />
+
+
+
 
 
