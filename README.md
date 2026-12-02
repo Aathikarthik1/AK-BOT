@@ -1,26 +1,29 @@
-**AK-Player** 
+# AK-Player
 
-<img width="380" height="320" alt="image" src="https://github.com/user-attachments/assets/49be9fc8-9b6d-47f6-9fff-7fc8847ab24c" />
+<p align="center">
+  <img width="380" height="320" alt="AK-Player" src="https://github.com/user-attachments/assets/49be9fc8-9b6d-47f6-9fff-7fc8847ab24c" />
+</p>
 
-AK-Player is a mini music player for my desk. It uses ESP32 microcontroller to read and play the music files stored on a microSD card. It has a built-in speaker, an OLED Display, and physical buttons for music playback. 
+AK-Player is a mini music player for my desk. It uses ESP32 microcontroller to read and play the music files stored on a microSD card. It has a built-in speaker, an OLED Display, and physical buttons for music playback.
 
-**Features**
+---
+
+## Features
 
 - Plays audio files stored on an SD card.
 - Displays song name, author, and maybe the cover.
 - Able to play, pause, and go to previous or next song.
 - It has a built-in speaker.
 
+## How it Works
 
- **How it Works**
- 
-The *ESP32 Feather V2* is the main controller of the device. It reads music files from the microSD card, and receives button inputs to control playback. The audio data is then sent to the MAX98357A amplifier, which provides audio signals for Speaker. Meanwhile, the ESP32 updates the OLED display information such as Song Name, Autho Name, and Song Cover (maybe). The entire product is powered using a rechargeable Lipo battery. All components are inside a custom 3D-Printer container. 
+The *ESP32 Feather V2* is the main controller of the device. It reads music files from the microSD card, and receives button inputs to control playback. The audio data is then sent to the MAX98357A amplifier, which provides audio signals for Speaker. Meanwhile, the ESP32 updates the OLED display information such as Song Name, Autho Name, and Song Cover (maybe). The entire product is powered using a rechargeable Lipo battery. All components are inside a custom 3D-Printer container.
 
-**Why I Made it**
+## Why I Made it
 
-I wanted to learn electronics, and be consistent toward this project. I am really interested in music, and always wanted a simple display that plays my favorite songs. So, I decided to create AK-Player. 
+I wanted to learn electronics, and be consistent toward this project. I am really interested in music, and always wanted a simple display that plays my favorite songs. So, I decided to create AK-Player.
 
-**Hardware**
+## Hardware
 
 - Esp32 Feather V2
 - 2.42" OLED Display
@@ -30,28 +33,14 @@ I wanted to learn electronics, and be consistent toward this project. I am reall
 - SD Card breakout
 - Tactile Buttons
 
-**CAD Pictures (ONSHAPE)**
+---
 
+## CAD Pictures (ONSHAPE)
 
-**FRONT**
-<img width="372" height="386" alt="image" src="https://github.com/user-attachments/assets/5965bba5-f5c0-4b3b-9a2b-8c9ad73442b7" />
+| Front | Side | Back |
+| :---: | :---: | :---: |
+| <img width="372" height="386" alt="Front" src="https://github.com/user-attachments/assets/5965bba5-f5c0-4b3b-9a2b-8c9ad73442b7" /> | <img width="398" height="384" alt="Side" src="https://github.com/user-attachments/assets/bb1988f6-c5e9-48c4-aa57-29a6615eb2bc" /> | <img width="367" height="386" alt="Back" src="https://github.com/user-attachments/assets/886e2376-0cc0-4e8a-8c02-0121e9ad6d88" /> |
 
-**SIDE**
-<img width="398" height="384" alt="image" src="https://github.com/user-attachments/assets/bb1988f6-c5e9-48c4-aa57-29a6615eb2bc" />
-
-**Back**
-
-<img width="367" height="386" alt="image" src="https://github.com/user-attachments/assets/886e2376-0cc0-4e8a-8c02-0121e9ad6d88" />
-
-**Bottom**
-
-<img width="265" height="192" alt="image" src="https://github.com/user-attachments/assets/134c3505-edf8-40c7-893a-9f2c645ad99f" />
-
-**Top**
-
-<img width="335" height="291" alt="image" src="https://github.com/user-attachments/assets/d75ff8d3-6c43-42f7-967d-3dd044bdf1b6" />
-
-
-
-
-
+| Bottom | Top |
+| :---: | :---: |
+| <img width="265" height="192" alt="Bottom" src="https://github.com/user-attachments/assets/134c3505-edf8-40c7-893a-9f2c645ad99f" /> | <img width="335" height="291" alt="Top" src="https://github.com/user-attachments/assets/d75ff8d3-6c43-42f7-967d-3dd044bdf1b6" /> |
