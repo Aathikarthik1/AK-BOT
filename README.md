@@ -11,13 +11,13 @@ AK-Player is a mini music player for my desk. It uses ESP32 microcontroller to r
 ## Features
 
 - Plays audio files stored on an SD card.
-- Displays song name, author, and maybe the cover.
+- Displays song name, author, and maybe after finishing, I might add the cover for fun. 
 - Able to play, pause, and go to previous or next song.
 - It has a built-in speaker.
 
 ## How it Works
 
-The *ESP32 Feather V2* is the main controller of the device. It reads music files from the microSD card, and receives button inputs to control playback. The audio data is then sent to the MAX98357A amplifier, which provides audio signals for Speaker. Meanwhile, the ESP32 updates the OLED display information such as Song Name, Autho Name, and Song Cover (maybe). The entire product is powered using a rechargeable Lipo battery. All components are inside a custom 3D-Printer container.
+The ESP32 Feather V2 is the main controller of the device. It reads music files from the microSD card, and receives button inputs to control playback. The audio data is then sent to the MAX98357A amplifier, which provides audio signals for Speaker. While, the ESP32 updates the OLED display information such as Song Name, Autho Name, and Song Cover (maybe). The entire product is powered using a rechargeable Lipo battery. All components are inside a custom 3D-Printer container.
 
 ## Why I Made it
 
