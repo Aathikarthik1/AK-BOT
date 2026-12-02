@@ -1,10 +1,10 @@
-# AK-Player
+# AK-Bot
 
 <p align="center">
-  <img width="380" height="320" alt="AK-Player" src="https://github.com/user-attachments/assets/49be9fc8-9b6d-47f6-9fff-7fc8847ab24c" />
+  <img width="380" height="320" alt="AK-Bot" src="https://github.com/user-attachments/assets/49be9fc8-9b6d-47f6-9fff-7fc8847ab24c" />
 </p>
 
-AK-Player is a mini music player for my desk. It uses ESP32 microcontroller to read and play the music files stored on a microSD card. It has a built-in speaker, an OLED Display, and physical buttons for music playback.
+AK-Bot is a mini music player for my desk. It uses ESP32 microcontroller to read and play the music files stored on a microSD card. It has a built-in speaker, an OLED Display, and physical buttons for music playback.
 
 ---
 
@@ -21,7 +21,7 @@ The ESP32 Feather V2 is the main controller of the device. It reads music files 
 
 ## Why I Made it
 
-I wanted to learn electronics, and be consistent toward this project. I am really interested in music, and always wanted a simple display that plays my favorite songs. So, I decided to create AK-Player.
+I wanted to learn electronics, and be consistent toward this project. I am really interested in music, and always wanted a simple display that plays my favorite songs. So, I decided to create AK-Bot.
 
 ## Hardware
 
