@@ -36,15 +36,19 @@ I wanted to learn electronics, and be consistent toward this project. I am reall
 ---
 ## BOM List
 
-Item,Qty,Supplier,Cost/item,Total Cost,link
-ESP32 Feather V2,1,Adafruit,$19.95,$19.95,https://www.adafruit.com/product/5400
-"2.42"" Hosyond OLED Display Module",1,Amazon,$15.99,$15.99,https://www.amazon.com/dp/B0GVDSGTWD?lv=shuf&keywords=i2c%2Boled%2Bdisplay%2B2.42&th=1&dib_tag=se&dib=eyJ2IjoiMSJ9.nOi3E4axqXRf5Z6cVaI-iL7p_4Q660ffd3ApdtMh3bZNHuDlO7qGYAS5dHbYAbPil9r2DX9jeNTkc9T-gspDUgfmNZ9wvSOxRQAJSutR3HzvdN3RbIbBb9OSBDOi5vOJdep5NZkE2Lb9zp3HgXykYEbn-Q5oq4uxg4CBw6B0Z-vPMemNo3a9GZnLMB_5JlRVOgKU0bmt3TbUnm5LOtzBTwIIfdF88ttl-I6Ivzh4Hqs.dgvp6tXOMdkDRKcFpVsuZmvdHlc1jVhYkujx-kdFvnw&qid=1795566390&sr=8-3&channelId=500&ref_=sr_1_3&plpRedirect=mhFallback
-MAX98357A,1,Adafruit,$5.95,$5.95,https://www.adafruit.com/product/3006
-"3"" Speaker",1,Adafruit,$1.95,$1.95,https://www.adafruit.com/product/1314
-3.7V 1000mAh Lipo Battery,1,Amazon,$8.69,$8.69,https://www.amazon.com/dp/B07BTWK13N?lv=shuf&channelId=500&plpRedirect=mhFallback&th=1
-SD Card Breakout Board,1,Adafruit,$3.50,$3.50,https://www.adafruit.com/product/4682?srsltid=AYCX9vLWD5glMtpX-uvk8bz6IExsCu12p9r9VlXx--rOwnc2T2zSD1SN
-STEMMA Tactile Push Button Pack,1,Adafruit,$7.50,$7.50,https://www.adafruit.com/product/4431
-Estimated total shipping,1,,,$0.00,
+
+| Item | Qty | Supplier | Cost/item | Total Cost |
+| :--- | :---: | :--- | :---: | :---: |
+| [ESP32 Feather V2](https://www.adafruit.com/product/5400) | 1 | Adafruit | $19.95 | $19.95 |
+| [2.42" Hosyond OLED Display Module](https://www.amazon.com/dp/B0GVDSGTWD) | 1 | Amazon | $15.99 | $15.99 |
+| [MAX98357A](https://www.adafruit.com/product/3006) | 1 | Adafruit | $5.95 | $5.95 |
+| [3" Speaker](https://www.adafruit.com/product/1314) | 1 | Adafruit | $1.95 | $1.95 |
+| [3.7V 1000mAh Lipo Battery](https://www.amazon.com/dp/B07BTWK13N) | 1 | Amazon | $8.69 | $8.69 |
+| [SD Card Breakout Board](https://www.adafruit.com/product/4682) | 1 | Adafruit | $3.50 | $3.50 |
+| [STEMMA Tactile Push Button Pack](https://www.adafruit.com/product/4431) | 1 | Adafruit | $7.50 | $7.50 |
+| Estimated total shipping | 1 | — | — | $0.00 |
+| **Total** | | | | **$63.53** |
+
 
 ---
 ## CAD Pictures (ONSHAPE)
