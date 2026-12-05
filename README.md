@@ -1,7 +1,7 @@
 # AK-Bot
 
 <p align="center">
-  <img width="380" height="320" alt="AK-Bot" src="https://github.com/user-attachments/assets/49be9fc8-9b6d-47f6-9fff-7fc8847ab24c" />
+  <img width="371" height="332" alt="image" src="https://github.com/user-attachments/assets/b52e9286-a1b0-4290-88cc-9fac2471f54f" />
 </p>
 
 AK-Bot is a mini music player for my desk. It uses ESP32 microcontroller to read and play the music files stored on a microSD card. It has a built-in speaker, an OLED Display, and physical buttons for music playback.
