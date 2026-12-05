@@ -59,6 +59,8 @@ For Adafruit, the total shipping and tax cost will be 9.51. And for amazon, sinc
 
 So After all that, here is the TOTAL cost for the project. 
 
+| Expense | Cost |
+| :--- | :---: |
 | Electronics and Components | $58.53 |
 | Shipping and Taxes | $11.30 |
 | 3D Printing | ~$10.00 |
