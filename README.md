@@ -60,3 +60,5 @@ Alright, other than those items,  We also need SDCard, and Wires. I have some wi
 | Bottom | Top |
 | :---: | :---: |
 | <img width="265" height="192" alt="Bottom" src="https://github.com/user-attachments/assets/134c3505-edf8-40c7-893a-9f2c645ad99f" /> | <img width="335" height="291" alt="Top" src="https://github.com/user-attachments/assets/d75ff8d3-6c43-42f7-967d-3dd044bdf1b6" /> |
+
+I am providing my Onshape link here. Onshape Project Link(https://cad.onshape.com/documents/bfda91b5d3e340cd90761920/w/302cf6c8128d2af969420f96/e/d34874ec255705a0049a8c8c?renderMode=0&uiState=6b14962246ced39629252e38)
