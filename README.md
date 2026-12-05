@@ -45,7 +45,7 @@ I wanted to learn electronics, and be consistent toward this project. I am reall
 | [3" Speaker](https://www.adafruit.com/product/1314) | 1 | Adafruit | $1.95 | $1.95 |
 | [3.7V 1000mAh Lipo Battery](https://www.amazon.com/dp/B07BTWK13N) | 1 | Amazon | $8.69 | $8.69 |
 | [SD Card Breakout Board](https://www.adafruit.com/product/4682) | 1 | Adafruit | $3.50 | $3.50 |
-| [Tactile Buttons 6mm]([https://www.adafruit.com/product/4431](https://www.adafruit.com/product/367)) | 1 | Adafruit | $7.50 | $2.50 |
+| [Tactile Buttons 6mm]((https://www.adafruit.com/product/367)) | 1 | Adafruit | $7.50 | $2.50 |
 | Estimated total shipping | 1 | — | — | $11.3 |
 | **Total** | | | | **$69.83** |
 
