@@ -57,6 +57,14 @@ For testing phase, it requires jumper wires and breadboard to check everything w
 
 For Adafruit, the total shipping and tax cost will be 9.51. And for amazon, since I have Free shipping, the tax is 1.79. 
 
+So After all that, here is the TOTAL cost for the project. 
+
+| Electronics and Components | $58.53 |
+| Shipping and Taxes | $11.30 |
+| 3D Printing | ~$10.00 |
+| **Total Estimated Cost** | **$79.83** |
+
+
 ---
 
 ## CAD Pictures (ONSHAPE)
