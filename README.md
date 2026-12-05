@@ -45,9 +45,9 @@ I wanted to learn electronics, and be consistent toward this project. I am reall
 | [3" Speaker](https://www.adafruit.com/product/1314) | 1 | Adafruit | $1.95 | $1.95 |
 | [3.7V 1000mAh Lipo Battery](https://www.amazon.com/dp/B07BTWK13N) | 1 | Amazon | $8.69 | $8.69 |
 | [SD Card Breakout Board](https://www.adafruit.com/product/4682) | 1 | Adafruit | $3.50 | $3.50 |
-| [STEMMA Tactile Push Button Pack](https://www.adafruit.com/product/4431) | 1 | Adafruit | $7.50 | $7.50 |
-| Estimated total shipping | 1 | — | — | $0.00 |
-| **Total** | | | | **$63.53** |
+| [Tactile Buttons 6mm]([https://www.adafruit.com/product/4431](https://www.adafruit.com/product/367)) | 1 | Adafruit | $7.50 | $2.50 |
+| Estimated total shipping | 1 | — | — | $11.3 |
+| **Total** | | | | **$69.83** |
 
 Alright, other than those items,  We also need SDCard, and Wires. I have some wires from my previos project. I am going to be using that. And I also have SDCards. In terms of 3D prinintg, it is apprxoimately 10 dollars. I am able to cover for 3d-prining. And taxes is also around x dollars. I am also covering for that. For testing phase, it requires jumper wires and breadboard to make things work. And I alrady have those so I am not adding it to my BOM List. 
 ---
