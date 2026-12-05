@@ -11,7 +11,7 @@ AK-Bot is a mini music player for my desk. It uses ESP32 microcontroller to read
 ## Features
 
 - Plays audio files stored on an SD card.
-- Displays song name, author, and maybe after finishing, I might add the cover for fun. 
+- Displays song name, author, and maybe after finishing, I might add the cover for fun.
 - Able to play, pause, and go to previous or next song.
 - It has a built-in speaker.
 
@@ -34,8 +34,8 @@ I wanted to learn electronics, and be consistent toward this project. I am reall
 - Tactile Buttons
 
 ---
-## BOM List
 
+## BOM List
 
 | Item | Qty | Supplier | Cost/item | Total Cost |
 | :--- | :---: | :--- | :---: | :---: |
@@ -45,12 +45,20 @@ I wanted to learn electronics, and be consistent toward this project. I am reall
 | [3" Speaker](https://www.adafruit.com/product/1314) | 1 | Adafruit | $1.95 | $1.95 |
 | [3.7V 1000mAh Lipo Battery](https://www.amazon.com/dp/B07BTWK13N) | 1 | Amazon | $8.69 | $8.69 |
 | [SD Card Breakout Board](https://www.adafruit.com/product/4682) | 1 | Adafruit | $3.50 | $3.50 |
-| [Tactile Buttons 6mm]((https://www.adafruit.com/product/367)) | 1 | Adafruit | $7.50 | $2.50 |
+| [Tactile Buttons 6mm](https://www.adafruit.com/product/367) | 1 | Adafruit | $7.50 | $2.50 |
 | Estimated total shipping | 1 | — | — | $11.3 |
 | **Total** | | | | **$69.83** |
 
-Alright, other than those items,  We also need SDCard, and Wires. I have some wires from my previos project. I am going to be using that. And I also have SDCards. In terms of 3D prinintg, it is apprxoimately 10 dollars. I am able to cover for 3d-prining. And taxes is also around x dollars. I am also covering for that. For testing phase, it requires jumper wires and breadboard to make things work. And I alrady have those so I am not adding it to my BOM List. For Adafruit, the total shipping and tax cost will be 9.51. And for amazon, since I have Free shipping, the tax is 1.79
+Alright, other than those items, We also need SDCard, and Wires. I have some wires from my previos project. I am going to be using that. And I also have SDCards.
+
+In terms of 3D prinintg, it is apprxoimately 10 dollars. I am able to cover for 3d-prining. And taxes is also around x dollars. I am also covering for that.
+
+For testing phase, it requires jumper wires and breadboard to make things work. And I alrady have those so I am not adding it to my BOM List.
+
+For Adafruit, the total shipping and tax cost will be 9.51. And for amazon, since I have Free shipping, the tax is 1.79
+
 ---
+
 ## CAD Pictures (ONSHAPE)
 
 | Front | Side | Back |
@@ -61,4 +69,6 @@ Alright, other than those items,  We also need SDCard, and Wires. I have some wi
 | :---: | :---: |
 | <img width="265" height="192" alt="Bottom" src="https://github.com/user-attachments/assets/134c3505-edf8-40c7-893a-9f2c645ad99f" /> | <img width="335" height="291" alt="Top" src="https://github.com/user-attachments/assets/d75ff8d3-6c43-42f7-967d-3dd044bdf1b6" /> |
 
-I am providing my Onshape link here. Onshape Project Link(https://cad.onshape.com/documents/bfda91b5d3e340cd90761920/w/302cf6c8128d2af969420f96/e/d34874ec255705a0049a8c8c?renderMode=0&uiState=6b14962246ced39629252e38)
+I am providing my Onshape link here.
+
+[Onshape Project Link](https://cad.onshape.com/documents/bfda91b5d3e340cd90761920/w/302cf6c8128d2af969420f96/e/d34874ec255705a0049a8c8c?renderMode=0&uiState=6b14962246ced39629252e38)
