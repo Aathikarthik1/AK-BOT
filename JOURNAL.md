@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 2 | Tier 2 | 13.08h | 14 |
+| Week 2 | Tier 1 | 12.75h | 14 |
 
 ## Contents
 
@@ -128,7 +128,7 @@ My read.me was looking very bad at first, but I watched a markdown tutorial, and
 
 ### 2026-12-05: ![image](https://halflife.hackclub-assets.com/sessions/Wr1egibQUJYv4jFpPgopRFU4s45pdYLH/c083fccbdfc27db5e9d98187f9a6ee62ee401e01deff751c7d0e4acac4d5c585.png)
 
-**0.5h**
+**0.17h** _(0.5h logged, adjusted by a reviewer)_
 
 ![image](https://halflife.hackclub-assets.com/sessions/Wr1egibQUJYv4jFpPgopRFU4s45pdYLH/c083fccbdfc27db5e9d98187f9a6ee62ee401e01deff751c7d0e4acac4d5c585.png)
 
