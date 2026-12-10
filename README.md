@@ -73,7 +73,8 @@ So After all that, here is the TOTAL cost for the project.
 
 | Front | Side | Back |
 | :---: | :---: | :---: |
-| <img width="488" height="384" alt="image" src="https://github.com/user-attachments/assets/f3f76cde-9fce-4fb6-a5a1-94080f9a6ab1" /> | <img width="398" height="384" alt="Side" src="https://github.com/user-attachments/assets/bb1988f6-c5e9-48c4-aa57-29a6615eb2bc" /> | <img width="367" height="386" alt="Back" src="https://github.com/user-attachments/assets/886e2376-0cc0-4e8a-8c02-0121e9ad6d88" /> |
+| <img width="350" height="304" alt="image" src="https://github.com/user-attachments/assets/e6cb51cb-9d7a-4120-9116-36d07b8c271c" />
+ | <img width="398" height="384" alt="Side" src="https://github.com/user-attachments/assets/bb1988f6-c5e9-48c4-aa57-29a6615eb2bc" /> | <img width="367" height="386" alt="Back" src="https://github.com/user-attachments/assets/886e2376-0cc0-4e8a-8c02-0121e9ad6d88" /> |
 
 | Bottom | Top |
 | :---: | :---: |
